@@ -5,7 +5,7 @@
 
 ## Sobre mim
 
-Estudante de Análise e Desenvolvimento de Sistemas na UNIPÊ, buscando estágio em desenvolvimento e banco de dados.
+**Desenvolvedor em formação.** Curso Análise e Desenvolvimento de Sistemas na UNIPÊ e busco estágio em desenvolvimento e banco de dados.
 Aprendo construindo: publico projetos com telas, banco de dados e testes, uso IA como apoio e procuro entender o que entrego.
 
 ## Tecnologias
